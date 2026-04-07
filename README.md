@@ -14,3 +14,6 @@ The system produces a first-draft customer support email response that is polite
 
 ## Why This Task Is Valuable
 This task is valuable because customer support teams handle many repetitive writing tasks every day. A GenAI workflow can save time, improve consistency, and help agents respond faster. However, human review is still important for sensitive cases such as refunds, legal complaints, or unclear customer requests.
+
+## Video Link
+https://youtu.be/al4DoEiVCKI
