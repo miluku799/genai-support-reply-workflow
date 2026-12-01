@@ -1,4 +1,4 @@
-# HW2 – Build and Evaluate a Simple GenAI Workflow
+# genai-support-reply-workflow
 
 ## Chosen Workflow
 Drafting customer support responses for an e-commerce company.
