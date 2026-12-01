@@ -1,4 +1,4 @@
-# genai-support-reply-workflow
+# GenAI Support Reply Workflow: Build and Evaluate
 
 ## Chosen Workflow
 Drafting customer support responses for an e-commerce company.
